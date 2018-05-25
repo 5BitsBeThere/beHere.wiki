@@ -1,4 +1,4 @@
-Sistema gali rinkti duomenis apie registruotus asmenis: identifikuoti nuskaitytą kortelę, susieti ją su naudojančiu asmeniu, užfiksuoti laiką. Surinktus duomenis analizuoti: pateikti sąrašus, paiešką.
+Sistema kuri gali rinkti duomenis apie registruotus asmenis: identifikuoti nuskaitytą kortelę, susieti ją su naudojančiu asmeniu, užfiksuoti laiką. Surinktus duomenis analizuoti: pateikti sąrašus, paiešką.
 Funkciniai sistemos reikalavimai:
 	Vartotojas galės sužinoti kortelės nuskaitymo laiką.
 	Vartotojas galės matyti sąrašus atrinktus pagal norimą kriterijų, pavyzdžiui, konkretaus mėnesio ar dienos sąrašą.
